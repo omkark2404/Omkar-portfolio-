@@ -2,7 +2,7 @@
 
 B.E. Electronics Engineering (VLSI), Thapar Institute of Engineering & Technology, Class of 2027. Aspiring Business Analyst and AI/ML Engineer, exploring opportunities through data analysis and applied AI projects.
 
-[GitHub](https://github.com/omkark2404) · [LinkedIn](https://www.linkedin.com/in/omkar-kumar-2492371b1/)
+[Live site](https://omkar-portfolio-one-liard.vercel.app) · [GitHub](https://github.com/omkark2404) · [LinkedIn](https://www.linkedin.com/in/omkar-kumar-2492371b1/)
 
 ## Design
 
@@ -46,7 +46,7 @@ The scrapbook design is inspired by [Jayant Sunil Potdar's site](https://jayant.
 and his [3D Portfolio repository](https://github.com/Jayant-1/3D-Portfolio)
 (design/template inspiration only — no content copied). All portfolio content
 comes from Omkar's resumes and his own repositories. The original MIT licence
-and model attribution notices remain intact. See [asset provenance](ASSET_SOURCES.md).
+and model attribution notices remain intact in [LICENSE](LICENSE).
 
 ## Run locally
 
@@ -73,22 +73,10 @@ packages remain in `package.json` but are no longer imported.
 - No final résumé PDF is published; the hero links to the LinkedIn profile.
 - No verified achievements, certifications or testimonials are published, so
   those sections are omitted rather than shown empty.
-- No hosted portfolio URL is configured. Publishing requires separate
-  deployment work.
-
-## Outstanding confirmations
-
-- IIC TIET dates: the Experience section follows the Business Analyst resume
-  (Executive Board Member, Apr 2025–Apr 2026). The portfolio brief listed a
-  conflicting range (Jan 2025–Aug 2026).
-- CodeFusion: original authorship and the current maintainer's individual
-  contributions need clarification; repository ownership does not establish
-  sole original authorship.
-- Protos Consulting / Ralson: certificate titles not yet verified.
+- Live at https://omkar-portfolio-one-liard.vercel.app (Vercel).
 
 ## Verification and maintenance
 
 `npm run build` checks production compilation. A pull-request/push workflow
 runs the locked install and build. Lint/typecheck are not currently configured.
 
-[Current maintenance notes](PERSONALIZATION_REPORT.md) · [Deployment instructions](VERCEL_DEPLOYMENT.md)
