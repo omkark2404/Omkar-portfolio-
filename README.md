@@ -12,11 +12,10 @@ frames. The design and layout are inspired by the current
 [jayant.codes](https://jayant.codes/) scrapbook redesign — the look only.
 Every word, project and screenshot here is Omkar's own.
 
-The scrapbook design on `main` replaces the earlier dark 3D design
-(PR #1, superseded and not merged). The 3D scenes, Spline keyboard and Earth
+The scrapbook design on `main` replaces the earlier dark 3D design. The 3D scenes, Spline keyboard and Earth
 globe are gone; the site is plain React + Tailwind, so it renders anywhere
 without WebGL, Draco decoders or external 3D runtimes. The only external
-runtime dependency is Google Fonts (VT323 + Caveat), which fall back to
+runtime dependency is Google Fonts (VT323, Caveat, Archivo and Pixelify Sans), which fall back to
 monospace/cursive when offline.
 
 ## Selected projects
@@ -70,7 +69,7 @@ packages remain in `package.json` but are no longer imported.
 
 - Contact is available through LinkedIn. There is no contact form, and no
   email address or phone number is published (not confirmed for publication).
-- No final résumé PDF is published; the hero links to the LinkedIn profile.
+- The hero RESUME button links to the published résumé PDF (`public/Omkar_Kumar_Resume_BA.pdf`).
 - No verified achievements, certifications or testimonials are published, so
   those sections are omitted rather than shown empty.
 - Live at https://omkar-portfolio-one-liard.vercel.app (Vercel).
